@@ -1,0 +1,104 @@
+.plan-details {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.plan-header {
+  margin-bottom: 30px;
+}
+
+.plan-header h1 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.trainer-link {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.trainer-link:hover {
+  text-decoration: underline;
+}
+
+.plan-meta {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta-label {
+  font-size: 14px;
+  color: #7f8c8d;
+  margin-bottom: 5px;
+}
+
+.meta-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.meta-value.price {
+  color: #27ae60;
+}
+
+.plan-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.plan-content h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.plan-description {
+  line-height: 1.8;
+  color: #34495e;
+  font-size: 16px;
+}
+
+.subscription-badge {
+  background: #d4edda;
+  color: #155724;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.plan-preview {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.preview-message {
+  background: #fff3cd;
+  color: #856404;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.btn-large {
+  padding: 15px 40px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
